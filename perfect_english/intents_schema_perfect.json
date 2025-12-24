@@ -1,0 +1,107 @@
+{
+  "greeting": [
+    "I wanted to find out, I would appreciate it if you could Hello, how are you? before I make my decision",
+    "Hey, good morning because I'm trying to plan ahead please",
+    "I would appreciate it if you could Good afternoon thanks",
+    "Hello there because I'm trying to plan ahead if possible",
+    "Quick question, please Hi, hope you're doing well before I make my decision"
+  ],
+  "goodbye": [
+    "Quick question, I would appreciate it if you could Goodbye because I'm trying to plan ahead thanks",
+    "I was checking your website and I would appreciate it if you could Talk to you later if possible",
+    "Quick question, can you kindly See you soon as I'm considering taking the course soon if possible",
+    "Quick question, please Thanks, bye for now if possible",
+    "Quick question, please Thanks, bye for now if possible"
+  ],
+  "thank_you": [
+    "Just wanted to ask, I would appreciate it if you could I appreciate it if possible",
+    "Can you kindly Thank you so much as I'm considering taking the course soon",
+    "I would appreciate it if you could Thanks, I appreciate the assistance before I make my decision if possible",
+    "I was checking your website and I would appreciate it if you could That's very helpful since a friend recommended your training",
+    "I was checking your website and I would appreciate it if you could That's very helpful since a friend recommended your training"
+  ],
+  "company_info": [
+    "Just wanted to ask, I would appreciate it if you could Can you tell me more about ErikodxIT? please",
+    "I was checking your website and could you I'd like to know what ErikodxIT is as I'm considering taking the course soon please",
+    "Please What is ErikodxIT about? if possible",
+    "Quick question, Could you explain what ErikodxIT does? as I'm considering taking the course soon thanks",
+    "Quick question, Could you explain what ErikodxIT does? as I'm considering taking the course soon thanks"
+  ],
+  "contact_info": [
+    "I wanted to find out, please Can you provide your email and phone number? if possible",
+    "Just wanted to ask, please Where are you located? if possible",
+    "I wanted to find out, please What is your contact address? because I'm trying to plan ahead, kindly assist",
+    "Quick question, can you kindly How can I reach you? as I'm considering taking the course soon thanks",
+    "Quick question, can you kindly How can I reach you? as I'm considering taking the course soon thanks"
+  ],
+  "list_courses": [
+    "I was checking your website and please Do you have a course catalog? because I'm trying to plan ahead if possible",
+    "Quick question, What courses do you currently offer? since a friend recommended your training if possible",
+    "Just wanted to ask, please I'd like to know the courses you teach since a friend recommended your training thanks",
+    "Just wanted to ask, Can you list your available courses? before I make my decision please",
+    "Just wanted to ask, Can you list your available courses? before I make my decision please"
+  ],
+  "course_description": [
+    "Quick question, please What does Artificial Intelligence cover? before I make my decision thanks",
+    "I wanted to find out, please I'd like to understand what Data Engineering teaches since a friend recommended your training if possible",
+    "Just wanted to ask, I'd like to understand what Visualization and Dashboarding teaches before I make my decision, kindly assist",
+    "Just wanted to ask, please What does Data Engineering cover? before I make my decision please",
+    "Just wanted to ask, can you kindly I'd like to understand what Machine Learning Engineering teaches since a friend recommended your training, kindly assist"
+  ],
+  "ask_price": [
+    "Quick question, I would appreciate it if you could How much does Data Analysis with Python and SQL cost? please",
+    "Quick question, could you I'd like to know the cost of Data Analysis with Excel and Power BI please",
+    "Please Could you tell me the fee for Data Engineering? since a friend recommended your training please",
+    "I wanted to find out, I'd like to know the cost of Visualization and Dashboarding please",
+    "Could you How much does Data Engineering cost? before I make my decision"
+  ],
+  "ask_duration": [
+    "I wanted to find out, I'd like to know the length of Artificial Intelligence before I make my decision if possible",
+    "Just wanted to ask, could you How long does the Artificial Intelligence course take? as I'm considering taking the course soon please",
+    "Quick question, could you How long does the Visualization and Dashboarding course take? because I'm trying to plan ahead thanks",
+    "I wanted to find out, please I'd like to know the length of Visualization and Dashboarding because I'm trying to plan ahead thanks",
+    "I wanted to find out, How long does the Data Engineering course take?, kindly assist"
+  ],
+  "batch_schedule": [
+    "Could you Do you have weekend batches available? if possible",
+    "Quick question, please When are your batches starting? because I'm trying to plan ahead please",
+    "Just wanted to ask, I would appreciate it if you could Can you share the class schedule? before I make my decision thanks",
+    "Just wanted to ask, please What batches are currently running? please",
+    "Just wanted to ask, please What batches are currently running? please"
+  ],
+  "onboarding": [
+    "Can you kindly How do I get started? since a friend recommended your training",
+    "Quick question, please Can you guide me on how to join a class? as I'm considering taking the course soon thanks",
+    "I was checking your website and How do I register for a course? as I'm considering taking the course soon please",
+    "I was checking your website and please What is the enrollment process? because I'm trying to plan ahead if possible",
+    "I was checking your website and please What is the enrollment process? because I'm trying to plan ahead if possible"
+  ],
+  "prerequisites": [
+    "Just wanted to ask, please Can beginners enroll in Artificial Intelligence? because I'm trying to plan ahead please",
+    "I was checking your website and I would appreciate it if you could Do I need any background knowledge for Machine Learning Engineering? if possible",
+    "Could you Do I need any background knowledge for Data Engineering? before I make my decision if possible",
+    "I wanted to find out, could you Can beginners enroll in Machine Learning Engineering? because I'm trying to plan ahead",
+    "I was checking your website and Is prior experience required for Machine Learning Engineering? before I make my decision, kindly assist"
+  ],
+  "apply_for_job": [
+    "I wanted to find out, please Do you hire instructors? since a friend recommended your training thanks",
+    "I wanted to find out, How can I apply for a job at ErikodxIT? since a friend recommended your training thanks",
+    "I was checking your website and please Are there any job openings? please",
+    "Can you kindly What is the application process for working with you? because I'm trying to plan ahead please",
+    "Can you kindly What is the application process for working with you? because I'm trying to plan ahead please"
+  ],
+  "technical_support": [
+    "I wanted to find out, can you kindly I'm having trouble logging in before I make my decision",
+    "Just wanted to ask, can you kindly I think there is a problem with my account before I make my decision, kindly assist",
+    "Quick question, The website isn't loading properly because I'm trying to plan ahead thanks",
+    "I was checking your website and I would appreciate it if you could My payment is not going through before I make my decision, kindly assist",
+    "I was checking your website and I would appreciate it if you could My payment is not going through before I make my decision, kindly assist"
+  ],
+  "unknown_fallback": [
+    "Just wanted to ask, I would appreciate it if you could I don't quite follow because I'm trying to plan ahead thanks",
+    "I was checking your website and can you kindly Could you clarify that? because I'm trying to plan ahead if possible",
+    "Just wanted to ask, can you kindly Can you rephrase that? as I'm considering taking the course soon",
+    "I was checking your website and I would appreciate it if you could I'm not sure I understand because I'm trying to plan ahead thanks",
+    "I was checking your website and I would appreciate it if you could I'm not sure I understand because I'm trying to plan ahead thanks"
+  ]
+}

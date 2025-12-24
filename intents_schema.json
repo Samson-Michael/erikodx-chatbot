@@ -1,0 +1,167 @@
+{
+  "greeting": {
+    "examples": [
+      "Sorry to bother you, hello if possible.",
+      "Quick question: hello. because a friend recommended it.",
+      "Hi, hope you're doing well please.",
+      "Good morning. since I'm comparing options thanks.",
+      "Hey, good morning?",
+      "I'm wondering good morning. because a friend recommended it."
+    ],
+    "count_generated": 666
+  },
+  "goodbye": {
+    "examples": [
+      "Goodbye. before I make a decision please.",
+      "Bye, talk later. before I make a decision if possible.",
+      "I'm wondering see you soon. because a friend recommended it if possible.",
+      "Bye, talk later. before I make a decision if possible.",
+      "Bye, talk later. before I make a decision if possible.",
+      "Bye, talk later. before I make a decision if possible."
+    ],
+    "count_generated": 667
+  },
+  "thank_you": {
+    "examples": [
+      "Thanks, that's helpful. before I make a decision.",
+      "Thanks, that's helpful. to plan my budget.",
+      "Thank you. because a friend recommended it.",
+      "Appreciate it?",
+      "I'm wondering appreciate it. since I'm comparing options please.",
+      "Thank you. because a friend recommended it."
+    ],
+    "count_generated": 669
+  },
+  "company_info": {
+    "examples": [
+      "Quick question: tell me about ErikodxIT. since I'm comparing options if possible.",
+      "I'm wondering tell me about erikodxit. before I make a decision thanks.",
+      "Can you give me details about tell me about ErikodxIT. because a friend recommended it please.",
+      "I'm wondering tell me about erikodxit. because a friend recommended it please.",
+      "Sorry to bother you, Can you give me details about tell me about ErikodxIT. since I'm comparing options if possible.",
+      "Tell me more about tell me about ErikodxIT. before I make a decision thanks."
+    ],
+    "count_generated": 666
+  },
+  "contact_info": {
+    "examples": [
+      "Can you give me details about where are you located. because I'm planning to join soon please.",
+      "Tell me more about where are you located. because I'm planning to join soon.",
+      "Sorry to bother you, I'm wondering where are you located?",
+      "Where are you located. because I'm planning to join soon please.",
+      "Hi, quick one: Can you give me details about where are you located?",
+      "Tell me more about what is your address. to plan my budget thanks."
+    ],
+    "count_generated": 666
+  },
+  "list_courses": {
+    "examples": [
+      "I'd like to know what courses do you offer. since I'm comparing options please.",
+      "What courses do you offer. because a friend recommended it.",
+      "What courses do you offer. since I'm comparing options if possible.",
+      "I'd like to know what courses do you offer. since I'm comparing options if possible.",
+      "Tell me more about what courses do you offer. because a friend recommended it.",
+      "Could you tell me what courses do you offer. since I'm comparing options please."
+    ],
+    "count_generated": 667
+  },
+  "course_description": {
+    "examples": [
+      "I'd like to know what does Artificial Intelligence cover please.",
+      "I'd like to know what does Visualization and Dashboarding cover. to plan my budget please.",
+      "Could you tell me what does data analysis with python and sql cover. since I'm comparing options please.",
+      "What does Machine Learning Engineering cover. to plan my budget.",
+      "I'm wondering what does visualization and dashboarding cover. because I'm planning to join soon if possible.",
+      "Could you tell me what does artificial intelligence cover. since I'm comparing options if possible."
+    ],
+    "count_generated": 667
+  },
+  "ask_price": {
+    "examples": [
+      "I'm wondering how much is data analysis with python and sql. because a friend recommended it thanks.",
+      "Could you tell me how much is artificial intelligence. since I'm comparing options please.",
+      "Tell me more about how much is Visualization and Dashboarding. since I'm comparing options if possible.",
+      "Could you tell me how much is data engineering. before I make a decision.",
+      "Could you tell me how much is data engineering. because a friend recommended it if possible.",
+      "Sorry to bother you, how much is Data Analysis with Excel and Power BI. since I'm comparing options please."
+    ],
+    "count_generated": 666
+  },
+  "ask_duration": {
+    "examples": [
+      "Could you tell me how long is artificial intelligence. to plan my budget if possible.",
+      "Tell me more about how long is Visualization and Dashboarding. to plan my budget if possible.",
+      "Sorry to bother you, Could you tell me how long is data analysis with excel and power bi. because I'm planning to join soon if possible.",
+      "I'm wondering how long is data analysis with python and sql please.",
+      "How long is Data Analysis with Python and SQL. because I'm planning to join soon if possible.",
+      "I'd like to know how long is Data Analysis with Python and SQL. to plan my budget thanks."
+    ],
+    "count_generated": 667
+  },
+  "batch_schedule": {
+    "examples": [
+      "Could you tell me when are the batches. since I'm comparing options please.",
+      "Sorry to bother you, Can you give me details about when are the batches. before I make a decision if possible.",
+      "Quick question: I'd like to know when are the batches. since I'm comparing options please.",
+      "I'm wondering do you have weekend batches. before I make a decision.",
+      "Tell me more about do you have weekend batches. before I make a decision.",
+      "I'd like to know what batches are coming up."
+    ],
+    "count_generated": 666
+  },
+  "onboarding": {
+    "examples": [
+      "How do I register. to plan my budget please.",
+      "Tell me more about how do I register. since I'm comparing options if possible.",
+      "I'd like to know how do I register. to plan my budget please.",
+      "Could you tell me how do i register. since I'm comparing options if possible.",
+      "Quick question: I'd like to know what's the process to enroll.",
+      "I'm wondering what's the process to enroll?"
+    ],
+    "count_generated": 666
+  },
+  "prerequisites": {
+    "examples": [
+      "Can you give me details about do I need prior experience for Data Analysis with Excel and Power BI. because a friend recommended it if possible.",
+      "Hi, quick one: Could you tell me do I need prior experience for Data Analysis with Excel and Power BI. to plan my budget if possible.",
+      "Could you tell me do i need prior experience for artificial intelligence. to plan my budget if possible.",
+      "Sorry to bother you, do I need prior experience for Data Analysis with Python and SQL. because a friend recommended it if possible.",
+      "Hey, do I need prior experience for Visualization and Dashboarding. because a friend recommended it if possible.",
+      "Tell me more about do I need prior experience for Machine Learning Engineering. since I'm comparing options if possible."
+    ],
+    "count_generated": 667
+  },
+  "apply_for_job": {
+    "examples": [
+      "I'm wondering how do i apply for a job at erikodxit. since I'm comparing options if possible.",
+      "Sorry to bother you, Could you tell me are there open instructor positions. because a friend recommended it if possible.",
+      "Are there open instructor positions. to plan my budget please.",
+      "Are there open instructor positions?",
+      "I'm wondering how do i apply for a job at erikodxit. since I'm comparing options if possible.",
+      "I'm wondering how do i apply for a job at erikodxit. since I'm comparing options if possible."
+    ],
+    "count_generated": 666
+  },
+  "technical_support": {
+    "examples": [
+      "I can't log in to my account Could you help me with that. before I make a decision if possible.",
+      "I'm wondering i can't log in to my account please.",
+      "I can't log in to my account Could you help me with that. before I make a decision if possible.",
+      "I can't log in to my account Could you help me with that. before I make a decision if possible.",
+      "I can't log in to my account Could you help me with that. before I make a decision if possible.",
+      "I'm wondering i can't log in to my account please."
+    ],
+    "count_generated": 667
+  },
+  "unknown_fallback": {
+    "examples": [
+      "I'm wondering i don't understand. since I'm comparing options please.",
+      "I don't understand. because a friend recommended it if possible.",
+      "I don't understand. before I make a decision.",
+      "Can you rephrase that. because a friend recommended it please.",
+      "Can you rephrase that. since I'm comparing options if possible.",
+      "Can you rephrase that. since I'm comparing options thanks."
+    ],
+    "count_generated": 667
+  }
+}
